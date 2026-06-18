@@ -1,0 +1,25 @@
+src/C++/ThreadedSSLSocketConnection.h
+  47a99d6deb51cf21 183,185
+src/C++/ThreadedSSLSocketConnection.cpp
+  47a99d6deb51cf21 119,138,141,158,161,221,224-227,231,233-235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.2",
+  "base_commit_sha": "106661eb403f0162bebabbd308ab2c8893cc59a5",
+  "prompts": {
+    "47a99d6deb51cf21": {
+      "agent_id": {
+        "tool": "droid",
+        "id": "8551620b-9cdf-4ee5-8014-bdb0478ab60c",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Callum Miles",
+      "messages": [],
+      "total_additions": 16,
+      "total_deletions": 0,
+      "accepted_lines": 16,
+      "overriden_lines": 0
+    }
+  }
+}
